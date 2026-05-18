@@ -1,0 +1,87 @@
+/* =====================================================
+BACKGROUND
+===================================================== */
+
+.stApp {
+
+    background: linear-gradient(
+        135deg,
+        #050816,
+        #0f172a,
+        #111827
+    );
+
+    color: white;
+}
+
+/* =====================================================
+SIDEBAR
+===================================================== */
+
+section[data-testid="stSidebar"] {
+
+    background: rgba(10,15,30,0.95);
+
+    border-right: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(18px);
+}
+
+/* =====================================================
+CHAT MESSAGE
+===================================================== */
+
+[data-testid="stChatMessage"] {
+
+    background: rgba(255,255,255,0.03);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 18px;
+
+    padding: 1rem;
+
+    margin-bottom: 1rem;
+}
+
+/* =====================================================
+METRIC CARDS
+===================================================== */
+
+[data-testid="metric-container"] {
+
+    background: rgba(255,255,255,0.03);
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    padding: 1rem;
+}
+
+/* =====================================================
+POPUP DIALOG
+===================================================== */
+
+[data-testid="stModal"] {
+
+    background: rgba(10,15,30,0.98);
+
+    backdrop-filter: blur(20px);
+}
+
+/* =====================================================
+SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: rgba(255,255,255,0.15);
+
+    border-radius: 20px;
+}

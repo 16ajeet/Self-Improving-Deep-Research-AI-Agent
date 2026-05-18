@@ -1,0 +1,13 @@
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-groq
+sentence-transformers
+faiss-cpu
+tavily-python
+pandas
+numpy
+plotly
+python-dotenv
+typing-extensions

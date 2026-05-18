@@ -1,0 +1,12 @@
+{
+  "embed_model": "all-MiniLM-L6-v2",
+  "llm_model": "llama-3.1-8b-instant",
+  "max_iter": 3,
+  "top_k_docs": 2,
+  "export_date": "2026-05-18",
+  "eval_summary": {
+    "avg_confidence": 0.85,
+    "avg_iterations": 2.0,
+    "avg_latency_s": 30.5125
+  }
+}

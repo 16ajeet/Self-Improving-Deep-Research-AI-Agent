@@ -1,0 +1,5 @@
+query,iterations,confidence,latency_s,answer_len
+What is the difference between RAG and fine-tuning for LLMs?,3,0.75,24.46,3821
+Explain how LangGraph handles cyclic agent workflows,1,0.95,21.56,2124
+What are the best practices to reduce LLM hallucinations?,1,0.95,20.78,2881
+How does FAISS enable fast similarity search at scale?,3,0.75,55.25,1967
